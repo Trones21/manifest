@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=67.0", "setuptools_scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manifest"
+version = "0.1.0"
+description = "Generate markdown and ASCII manifests of your codebase."
+authors = [{ name = "Your Name", email = "your.email@example.com" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "rich>=13.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourname/manifest"
+
+[project.scripts]
+manifest = "manifest.cli:main"
